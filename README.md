@@ -6,14 +6,7 @@ A Touhou Project–themed mod for **Yu-Gi-Oh! Rogue Duelist**.
 
 ## Project contents
 
-The archive contains 152 files, including:
-
-- Mod configuration and gameplay data: `mod.json`, `run.json`, `characters.json`, `packs.json`, `shop.json`, `music.json`, `relics.json`, and `summons.json`
-- Custom card definitions, artwork, and Lua scripts
-- Custom character and shop artwork
-- Music assets and screen/duel music assignments
-- Custom rules and the Cirno ice-counter UI
-- Script notes and testing documentation
+Around 45 new cards with their own archetypes, 1 dualist and 3 relics.
 
 ## Installation
 
@@ -24,14 +17,14 @@ The archive contains 152 files, including:
 
 If the game or mod loader uses a different installation workflow, follow its current documentation.
 
-## Development and testing notes
+## Development
 
-The archive includes `CARD_SCRIPT_BATCH_035_060_README.txt` and several ICE counter test notes. These describe implementation assumptions and validation limits. Lua block structure was checked, but the notes state that a Lua parser and the EDOPro duel engine were not available for full engine validation. In-game testing is therefore still required.
+I try to make counter global through run rulsles. That all I did.
 
 ## Updates
 
-This project is intended to receive further updates. Check the repository's **Releases** and **Changelog** for new versions.
+Smaller Arc update per Touhou games. Depends on how many people like the idea.
 
 ## Credits and rights
 
-See individual assets and source files for project-specific attribution information. Please ensure you have the necessary rights or permissions to redistribute third-party artwork, music, and other included assets.
+All the music in this mod belongs to ©️ Team Shenhai Alice and ©️ Team Twightlight. All the artworks belong to rightful copyright holder and I don't claim these art as my own.
