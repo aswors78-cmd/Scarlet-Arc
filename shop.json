@@ -1,0 +1,39 @@
+{
+  "ui": {
+    "keeper_name": "Takane Yamashiro",
+    "keeper": "assets/shop/1122531.png",
+    "background": "assets/shop/1122530.jpg",
+    "lines": {
+      "welcome": [
+        "Welcome!! Wanna check out our illegal goods?"
+      ],
+      "reroll": [
+        "So you're one of those people!"
+      ],
+      "pack": [
+        "Okay? Don't tell anyone we sell those here!"
+      ],
+      "single": [
+        "Perfect! almost as in cherry blossom."
+      ],
+      "relic": [
+        "Those are fine!"
+      ],
+      "premiumRelic": [
+        "Yeag, idk about that one chief."
+      ],
+      "ultra": [
+        "Oh god they always sold out in 3 minutes!"
+      ],
+      "mixed": [
+        "Varieties? Not on my watch!"
+      ],
+      "poke": [
+        "Eww"
+      ],
+      "empty": [
+        "Guess that all she wrote"
+      ]
+    }
+  }
+}

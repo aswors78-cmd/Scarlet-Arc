@@ -1,0 +1,71 @@
+{
+  "add": [
+    {
+      "name": "Gensokyo Boost",
+      "folder": "Starter",
+      "key": "gensokyo_boost",
+      "price": 120,
+      "tag": "offense",
+      "art": "gensokyo_boost.png",
+      "blocks": [
+        {
+          "do": [
+            {
+              "k": "boost_atk",
+              "monster": "set:Gensokyo",
+              "n": 300
+            },
+            {
+              "k": "boost_def",
+              "monster": "set:Gensokyo",
+              "n": 300
+            }
+          ]
+        }
+      ],
+      "description": "Your \"Gensokyo\" monster gain 300 atk & def."
+    },
+    {
+      "folder": "Starter",
+      "name": "Mastermind's Strategy",
+      "key": "master_mind",
+      "price": 120,
+      "tag": "offense",
+      "art": "master_mind.png",
+      "blocks": [
+        {
+          "when": {
+            "k": "duel_start"
+          },
+          "do": [
+            {
+              "k": "summon_from_deck",
+              "monster": "set:Scarlet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "Starter",
+      "name": "Friendship is magic!!!",
+      "key": "friendship_magic",
+      "price": 120,
+      "tag": "offense",
+      "art": "friendship_magic.png",
+      "blocks": [
+        {
+          "when": {
+            "k": "duel_start"
+          },
+          "do": [
+            {
+              "k": "search_deck",
+              "monster": "set:Gensokyo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+TOUHOU ICE COUNTER - MANUAL APPLICATION TEST
+
+This build is based on the previously tested ATK/position build.
+
+CHANGE
+- Removed the global Normal Summon, Special Summon, and Flip Summon listeners.
+- Summoning a monster by itself no longer gives it an Ice Counter.
+- The shared global function remains available as IceCounter.Apply(card, amount).
+- Existing card effects that explicitly call Cirno's s.apply_ice() continue to
+  use the shared implementation when the duel-start Lua has loaded it.
+
+STANDARDIZED MECHANICS
+- Each Ice Counter reduces the monster's ATK by 100.
+- A monster with at least 1 Ice Counter cannot change battle position.
+- Counter ID remains 0x101.
+- The global function adds counters only when a card effect explicitly calls it.
+
+TEST
+1. Start a duel; confirm no Lua error.
+2. Normal Summon a monster without an Ice Counter effect: it should receive no
+   Ice Counter and should not have its ATK reduced or position locked.
+3. Special Summon a monster without an Ice Counter effect: same expected result.
+4. Use Cirno's effect to give an opponent's monster an Ice Counter.
+5. Confirm that monster loses 100 ATK and cannot change battle position.
+6. Give it another Ice Counter and confirm the ATK reduction becomes 200.
+
+If a card effect other than Cirno is intended to add Ice Counters, its script
+should call IceCounter.Apply(target, number_of_counters).

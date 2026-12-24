@@ -1,0 +1,123 @@
+{
+  "screens": {
+    "shop": [
+      "1-08-swing-a-fish-to-drive-away-flie",
+      "07-bad-apple"
+    ],
+    "characters": [
+      "1-02-usual-days"
+    ],
+    "victory": [
+      "1-18-eastern-heaven-of-scarlet-perceptio",
+      "1-12-skies-beyond-the-clouds"
+    ],
+    "defeat": [
+      "1-17-darkening-dusk",
+      "18-player-s-score"
+    ],
+    "title": [
+      "1-12-skies-beyond-the-clouds",
+      "1-18-eastern-heaven-of-scarlet-perceptio"
+    ],
+    "boss": [
+      "47-scheming-outside-the-box"
+    ],
+    "duel": [
+      "13-septette-for-a-dead-princess",
+      "37-tonight-stars-an-easygoing-egoist-liv",
+      "13-voile-the-magic-library",
+      "19-eastern-mystical-love-consultation",
+      "20-vessel-of-stars-casket-of-star",
+      "21-flowering-night",
+      "04-tomboyish-girl-in-love"
+    ],
+    "packs": [
+      "18-player-s-score"
+    ],
+    "draft": [
+      "47-scheming-outside-the-box"
+    ]
+  },
+  "tracks": [
+    {
+      "title": "1 08 Swing a Fish to Drive Away Flies",
+      "id": "1-08-swing-a-fish-to-drive-away-flie",
+      "file": "assets/music/1-08-swing-a-fish-to-drive-away-flie.mp3"
+    },
+    {
+      "title": "1 02. Usual Days",
+      "id": "1-02-usual-days",
+      "file": "assets/music/1-02-usual-days.mp3"
+    },
+    {
+      "id": "1-18-eastern-heaven-of-scarlet-perceptio",
+      "file": "assets/music/1-18-eastern-heaven-of-scarlet-perceptio.mp3"
+    },
+    {
+      "id": "1-12-skies-beyond-the-clouds",
+      "file": "assets/music/1-12-skies-beyond-the-clouds.mp3"
+    },
+    {
+      "id": "1-17-darkening-dusk",
+      "file": "assets/music/1-17-darkening-dusk.mp3"
+    },
+    {
+      "id": "1-18-eastern-heaven-of-scarlet-perceptio",
+      "file": "assets/music/1-18-eastern-heaven-of-scarlet-perceptio.mp3"
+    },
+    {
+      "id": "13-septette-for-a-dead-princess",
+      "file": "assets/music/13-septette-for-a-dead-princess.mp3"
+    },
+    {
+      "id": "18-player-s-score",
+      "file": "assets/music/18-player-s-score.mp3"
+    },
+    {
+      "id": "37-tonight-stars-an-easygoing-egoist-liv",
+      "file": "assets/music/37-tonight-stars-an-easygoing-egoist-liv.mp3"
+    },
+    {
+      "id": "47-scheming-outside-the-box",
+      "file": "assets/music/47-scheming-outside-the-box.mp3"
+    },
+    {
+      "id": "13-voile-the-magic-library",
+      "file": "assets/music/13-voile-the-magic-library.mp3"
+    },
+    {
+      "id": "19-eastern-mystical-love-consultation",
+      "file": "assets/music/19-eastern-mystical-love-consultation.mp3"
+    },
+    {
+      "id": "20-vessel-of-stars-casket-of-star",
+      "file": "assets/music/20-vessel-of-stars-casket-of-star.mp3"
+    },
+    {
+      "title": "07. Bad Apple!!",
+      "id": "07-bad-apple",
+      "file": "assets/music/07-bad-apple.mp3"
+    },
+    {
+      "id": "47-scheming-outside-the-box",
+      "file": "assets/music/47-scheming-outside-the-box.mp3"
+    },
+    {
+      "title": "21. Flowering Night",
+      "id": "21-flowering-night",
+      "file": "assets/music/21-flowering-night.mp3"
+    },
+    {
+      "id": "04-tomboyish-girl-in-love",
+      "file": "assets/music/04-tomboyish-girl-in-love.mp3"
+    }
+  ],
+  "monsters": {
+    "201000006": "19-eastern-mystical-love-consultation",
+    "201000008": "04-tomboyish-girl-in-love",
+    "201000017": "21-flowering-night",
+    "201000029": "13-voile-the-magic-library",
+    "201000032": "07-bad-apple",
+    "201000035": "13-septette-for-a-dead-princess"
+  }
+}

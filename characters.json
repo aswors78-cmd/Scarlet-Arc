@@ -1,0 +1,64 @@
+{
+  "add": [
+    {
+      "name": "Sumranko Usami",
+      "key": "sumi",
+      "sprite": "characters/sumi.png",
+      "background": "characters/sumi-background.jpg",
+      "race": "Spellcaster",
+      "attribute": "DARK",
+      "pack": "gensokyo_vol-SKY",
+      "starting_packs": [
+        "gensokyo_vol-SKY",
+        "gensokyo_vol-SKY",
+        "JP-305",
+        "EN-RDS"
+      ],
+      "starting_relic": "gensokyo_boost",
+      "theme": "She plays all \"Gensokyo\"archetypes",
+      "bonus": "Sumireko is an ordinary human from the Outside World who possesses extraordinary psychic abilities. She founded the Secret Sealing Club because of her fascination with the paranormal. Through mysterious occult phenomena, she discovered Gensokyo and became involved with its inhabitants. Unlike most characters, she has a connection to both the Outside World and Gensokyo, making her an unusual bridge between the two. ",
+      "loadout_name": "Main Characters Beatdown",
+      "cards": [
+        "Reimu Hakurai, Shrine Maiden of Gensokyo",
+        "Land of Illusions, Gensokyo",
+        "Marisa Kirisame, Some Ordinary Magician"
+      ],
+      "loadouts": [
+        {
+          "name": "Who the Culprit?",
+          "starting_relic": "master_mind",
+          "starting_packs": [
+            "gensokyo_vol-SKY",
+            "gensokyo_vol-SKY",
+            "JP-301",
+            "EN-LOD"
+          ],
+          "cards": [
+            "Mistress of Scarlet Mansion, Remilia Scarlet",
+            "Scarlet Devil Incident",
+            "Devilish Little Sister, Flandre Scarlet"
+          ],
+          "unlock_level": 1
+        },
+        {
+          "name": "We have friends?",
+          "starting_relic": "friendship_magic",
+          "starting_packs": [
+            "gensokyo_vol-SKY",
+            "gensokyo_vol-SKY",
+            "CUSTOM-HEAVENS-WRATH",
+            "EN-MFC"
+          ],
+          "unlock_level": 2,
+          "cards": [
+            "Expert Incidents resolvers, Reimu & Marisa",
+            "Reimu Hakurai, Shrine Maiden of Gensokyo",
+            "Marisa Kirisame, Some Ordinary Magician",
+            "Scarlet Devil Incident",
+            "Mistress of Scarlet Mansion, Remilia Scarlet"
+          ]
+        }
+      ]
+    }
+  ]
+}

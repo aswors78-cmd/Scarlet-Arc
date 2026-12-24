@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {
+      "when": "duel_start",
+      "do": {
+        "lua": "rules/ice.lua"
+      }
+    }
+  ]
+}
