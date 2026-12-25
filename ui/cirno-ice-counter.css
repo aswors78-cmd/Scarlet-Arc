@@ -1,7 +1,7 @@
 
 /* Cirno - Ice Counter UI */
 
-.zone[data-code="201000003"] .spell-counter {
+.zone[data-code="287450003"] .spell-counter {
     background: linear-gradient(
         135deg,
         #e5fbff,
@@ -21,7 +21,7 @@
 }
 
 /* Snowflake icon */
-.zone[data-code="201000003"] .spell-counter::before {
+.zone[data-code="287450003"] .spell-counter::before {
     content: "❄";
     display: inline-block;
     margin-right: 4px;
