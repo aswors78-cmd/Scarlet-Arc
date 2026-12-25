@@ -6,7 +6,7 @@ A Touhou Project–themed mod for **Yu-Gi-Oh! Rogue Duelist**.
 
 ## Project contents
 
-Around 45 new cards with their own archetypes, 1 dualist and 3 relics.
+Around 45 new cards with their own archetypes, 1 dualist and 6 relics.
 
 ## Installation
 
