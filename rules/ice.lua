@@ -12,7 +12,7 @@ IceCounter.COUNTER_ID = 0x101
 IceCounter.VERSION = "manual-application-test-1"
 
 local COUNTER_ID = IceCounter.COUNTER_ID
-local APPLY_FLAG = 201099901
+local APPLY_FLAG = 287549901
 
 function IceCounter.AtkValue(e, c)
     return -100 * c:GetCounter(COUNTER_ID)
