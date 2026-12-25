@@ -66,6 +66,38 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Good guy Team",
+      "folder": "Extra Relics",
+      "key": "goodguy_team",
+      "price": 999999,
+      "tag": "draw",
+      "art": "goodguy_team.png",
+      "description": "Special relics exclusive to these loadouts. Manifest 1 non \"Scarlet\" monster into your hand."
+    },
+    {
+      "folder": "Extra Relics",
+      "price": 999999,
+      "tag": "draw",
+      "description": "Special relics exclusive to these loadouts. Manifest 1 \"Gensokyo\" monster to your hand.",
+      "art": "eosd_team.png",
+      "name": "EOSD Team",
+      "key": "eosd_team"
+    },
+    {
+      "name": "Culprit Team",
+      "folder": "Extra Relics",
+      "key": "culprit_team",
+      "price": 999999,
+      "tag": "draw",
+      "description": "Special relics exclusive to these loadouts. Manifest 1 \"Scarlet\" monster to your hand.",
+      "art": "culprit_team.png"
     }
+  ],
+  "remove": [
+    "goodguy_team",
+    "culprit_team",
+    "eosd_team"
   ]
 }

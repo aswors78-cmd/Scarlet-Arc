@@ -15,7 +15,7 @@
         "EN-RDS"
       ],
       "starting_relic": "gensokyo_boost",
-      "theme": "She plays all \"Gensokyo\"archetypes",
+      "theme": "She love plays all \"Gensokyo\" Archetypes",
       "bonus": "Sumireko is an ordinary human from the Outside World who possesses extraordinary psychic abilities. She founded the Secret Sealing Club because of her fascination with the paranormal. Through mysterious occult phenomena, she discovered Gensokyo and became involved with its inhabitants. Unlike most characters, she has a connection to both the Outside World and Gensokyo, making her an unusual bridge between the two. ",
       "loadout_name": "Main Characters Beatdown",
       "cards": [
@@ -38,7 +38,10 @@
             "Scarlet Devil Incident",
             "Devilish Little Sister, Flandre Scarlet"
           ],
-          "unlock_level": 1
+          "unlock_level": 1,
+          "more_starting_relics": [
+            "culprit_team"
+          ]
         },
         {
           "name": "We have friends?",
@@ -56,8 +59,14 @@
             "Marisa Kirisame, Some Ordinary Magician",
             "Scarlet Devil Incident",
             "Mistress of Scarlet Mansion, Remilia Scarlet"
+          ],
+          "more_starting_relics": [
+            "eosd_team"
           ]
         }
+      ],
+      "more_starting_relics": [
+        "goodguy_team"
       ]
     }
   ]
