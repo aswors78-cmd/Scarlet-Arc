@@ -3,11 +3,11 @@ ICE COUNTER CROSS-FILE TESTS
 Install as a separate test mod / keep your original ZIP backed up.
 
 Test cards:
-201000026 - Duel.LoadScript("ice_counter_shared.lua")
-201000027 - require("ice_counter_shared")
-201000028 - dofile("ice_counter_shared.lua")
+287450026 - Duel.LoadScript("ice_counter_shared.lua")
+287450027 - require("ice_counter_shared")
+287450028 - dofile("ice_counter_shared.lua")
 
-Card 201000025 (Misty Lake) already exists in your original mod and is unchanged.
+Card 287450025 (Misty Lake) already exists in your original mod and is unchanged.
 
 Each test card attempts to add 1 Ice Counter when Normal or Special Summoned.
 If its loading method works, its ATK should fall from 1000 to 900 and it should
