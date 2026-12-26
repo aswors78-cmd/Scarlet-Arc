@@ -89,7 +89,7 @@
           "v": 287450002
         }
       ],
-      "desc": "Fusion Materials: \"Reimu Hakurai, Shrine Maiden of Gensokyo\" + \"Marisa Kirisame, Some Ordinary Magician\". Must first be Fusion Summoned. If this card is Normal or Special Summoned: Destroy 1 \"Incident\" Spell Card on the field, then banish 1 card your opponent controls. Once per turn: You can banish 1 card your opponent controls. Each time a Spell Card is activated, place 1 Spell Counter on this card (max. 3). You can remove 3 Spell Counters from this card; inflict damage to your opponent equal to this card's ATK.",
+      "desc": "Fusion Materials: \"Reimu Hakurai, Shrine Maiden of Gensokyo\" + \"Marisa Kirisame, Some Ordinary Magician\". Must first be Fusion Summoned. \nIf this card is Normal or Special Summoned: Destroy 1 \"Incident\" Spell Card on the field, then banish 1 card your opponent controls. \nOnce per turn: You can banish 1 card your opponent controls. \nEach time a Spell Card is activated, place 1 Spell Counter on this card (max. 3). \nYou can remove 3 Spell Counters from this card; inflict damage to your opponent equal to this card's ATK.",
       "strings": [
         "Banish 1 card",
         "Inflict Damage to opponent"
@@ -135,7 +135,7 @@
         "Gensokyo",
         "Duo"
       ],
-      "desc": "Fusion Materials: \"Ice Fairy of Misty Lake, Cirno\" + \"Great Fairy, Daiyousei\". Must first be Fusion Summoned. If this card is Special Summoned: Target 1 face-up monster your opponent controls; place 1 Ice Counter on it. This card gains 100 ATK for each face-up \"Gensokyo\" monster on the field. This card inflicts piercing battle damage when it attacks a monster with an Ice Counter. Your opponent's monsters with 2 or more Ice Counters cannot attack. During your Draw Phase: Place 1 Ice Counter on a randomly selected face-up monster your opponent controls."
+      "desc": "Fusion Materials: \"Ice Fairy of Misty Lake, Cirno\" + \"Great Fairy, Daiyousei\". Must first be Fusion Summoned. \nIf this card is Special Summoned: Target 1 face-up monster your opponent controls; place 1 Ice Counter on it. \nThis card gains 100 ATK for each face-up \"Gensokyo\" monster on the field. \nThis card inflicts piercing battle damage when it attacks a monster with an Ice Counter. \nYour opponent's monsters with 2 or more Ice Counters cannot attack. \nDuring your Draw Phase: Place 1 Ice Counter on a randomly selected face-up monster your opponent controls."
     },
     {
       "type": "Spell Card",
@@ -269,7 +269,7 @@
       "level": 8,
       "atk": 3000,
       "defense": 5000,
-      "desc": "Fusion Materials: \"Scarlet Devil's Head maid, Sakuya Izayoi\" + \"Gate Guardian of Scarlet Devil Mansion, Hong Meiling\". Must first be Fusion Summoned. You can use 1 Fusion Substitute monster as a Fusion Material. If this card is Special Summoned: You can target 1 card your opponent controls; return it to the hand, then Special Summon 1 \"Fairy Maid\" Token (Fairy/DARK/Level 1/ATK 500/DEF 500). This card cannot be destroyed by battle. When this card declares an attack: Special Summon 1 \"Fairy Maid\" Token (Fairy/DARK/Level 1/ATK 500/DEF 500). If this card inflicts battle damage to your opponent: Your opponent skips their next Battle Phase. You can only use this effect once per Duel.",
+      "desc": "Fusion Materials: \"Scarlet Devil's Head maid, Sakuya Izayoi\" + \"Gate Guardian of Scarlet Devil Mansion, Hong Meiling\". Must first be Fusion Summoned. You can use 1 Fusion Substitute monster as a Fusion Material. \nIf this card is Special Summoned: You can target 1 card your opponent controls; return it to the hand, then Special Summon 1 \"Fairy Maid\" Token (Fairy/DARK/Level 1/ATK 500/DEF 500). This card cannot be destroyed by battle. \nWhen this card declares an attack: Special Summon 1 \"Fairy Maid\" Token (Fairy/DARK/Level 1/ATK 500/DEF 500). \nIf this card inflicts battle damage to your opponent: Your opponent skips their next Battle Phase. You can only use this effect once per Duel.",
       "archetypes": [
         "Gensokyo",
         "Duo",
@@ -418,7 +418,7 @@
       "folder": "Gensokyo Main Characters",
       "id": 287450027,
       "name": "The Girl of Knowledge and Shade, Patchouli Knowledge",
-      "desc": "If this card is Normal or Special Summoned: Place 1 Spell Counter on it. Each time a Spell Card is activated, place 1 Spell Counter on this card (max. 7). Once per turn: You can remove 1 Spell Counter from this card; inflict 500 damage to your opponent. Once per turn: You can remove 1 Spell Counter from this card; gain 500 LP. You can remove 7 Spell Counters from this card; inflict 2500 damage to your opponent, and if you do, gain 2500 LP.",
+      "desc": "If this card is Normal or Special Summoned: Place 1 Spell Counter on it. Each time a Spell Card is activated, place 1 Spell Counter on this card (max. 7). \nOnce per turn: You can remove 1 Spell Counter from this card; inflict 500 damage to your opponent. \nOnce per turn: You can remove 1 Spell Counter from this card; gain 500 LP. \nYou can remove 7 Spell Counters from this card; inflict 2500 damage to your opponent, and if you do, gain 2500 LP.",
       "strings": [
         "Spend 1 spell counter to inflict 500 damage ",
         "Spend 1 spell counter to gain 500 LP",
@@ -506,7 +506,7 @@
       "level": 6,
       "atk": 2000,
       "defense": 2000,
-      "desc": "Fusion Materials: \"Youkai of Darkness, Rumia\" + \"Unnamed Little Devil, Koakuma\". Must first be Fusion Summoned. If this card is Special Summoned from the Extra Deck: Destroy all other monsters on the field. During your End Phase: Take 2000 damage. If this card is sent from the field to the GY: Special Summon 1 \"Youkai of Darkness, Rumia\" in Attack Position and 1 \"Unnamed Little Devil, Koakuma\" in Defense Position from your GY."
+      "desc": "Fusion Materials: \"Youkai of Darkness, Rumia\" + \"Unnamed Little Devil, Koakuma\". Must first be Fusion Summoned. \nIf this card is Special Summoned from the Extra Deck: Destroy all other monsters on the field. \n-During your End Phase: Take 2000 damage.\nIf this card is sent from the field to the GY: Special Summon 1 \"Youkai of Darkness, Rumia\" in Attack Position and 1 \"Unnamed Little Devil, Koakuma\" in Defense Position from your GY."
     },
     {
       "type": "Effect Monster",
@@ -556,7 +556,7 @@
         "Gensokyo",
         "Duo"
       ],
-      "desc": "Fusion Materials: \"Mistress of Scarlet Mansion, Remilia Scarlet\" + \"Devilish Little Sister, Flandre Scarlet\". Must first be Fusion Summoned. You can use 1 Fusion Substitute monster as a Fusion Material. If this card is Special Summoned from the Extra Deck: Inflict 2000 damage to your opponent, and if you do, gain 2000 LP. Once per turn, when this card declares an attack: This card can make 1 additional attack during this Battle Phase, and if you do, Special Summon 1 \"Flandre Scarlet (Fake)\" Token with the same ATK/DEF as this card. Destroy that Token during the End Phase. If this card destroys an opponent's monster by battle: Your opponent randomly discards 1 card."
+      "desc": "Fusion Materials: \"Mistress of Scarlet Mansion, Remilia Scarlet\" + \"Devilish Little Sister, Flandre Scarlet\". Must first be Fusion Summoned. You can use 1 Fusion Substitute monster as a Fusion Material. \nIf this card is Special Summoned from the Extra Deck: Inflict 2000 damage to your opponent, and if you do, gain 2000 LP. \nOnce per turn, when this card declares an attack: This card can make 1 additional attack during this Battle Phase, and if you do, Special Summon 1 \"Flandre Scarlet (Fake)\" Token with the same ATK/DEF as this card. Destroy that Token during the End Phase. \nIf this card destroys an opponent's monster by battle: Your opponent randomly discards 1 card."
     },
     {
       "type": "Spell Card",
